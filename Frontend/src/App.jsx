@@ -5,6 +5,8 @@ import Home from "./otherComponents/Home";
 import StudentCount from "./otherComponents/StudentCount";
 import { Routes, Route } from "react-router-dom";
 import GetPredictionFor from "./otherComponents/GetPredictionfor";
+import ChooseAction from "./otherComponents/ChooseAction";
+import EnterData from "./otherComponents/EnterData";
 
 function App() {
   return (
@@ -12,6 +14,8 @@ function App() {
       <NavBar />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/choose" element={<ChooseAction />} />
+        <Route path="/enter-data" element={<EnterData />} />
         <Route path="/predict" element={<GetPredictionFor />} />
         <Route path="/predict/:meal" element={<StudentCount />} />
       </Routes>
